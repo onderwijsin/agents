@@ -35,12 +35,13 @@ verzoek om visuele verificatie.
 - Gebruik in de kolom “Regel” bestaande regelcodes uit de toepasselijke referentie.
   Verzin geen code. Ontbreekt een code, vermeld “—”;
   bij uitsluitend een technische beperking: “Niet verifieerbaar”.
-- Tabel 3 bevat concrete voorgestelde UTM-URL’s volgens
-  [de gedeelde linkregels](linkregels.md). Licht vooraf de gekozen `utm_campaign`
-  en eventuele `utm_content` toe. Groepeer locaties alleen als hun volledige
+- Tabel 3 bevat concrete voorgestelde UTM-URL’s met alle vier de parameters
+  volgens [de gedeelde linkregels](linkregels.md). Licht vooraf de gekozen
+  editienaam en bloknamen toe. Groepeer locaties alleen als hun volledige
   voorgestelde URL identiek is. Toon de volledige URL als klikbare link; open hem
   niet. Rapporteer de afwijking en regelcode in tabel 1 en zet de URL in tabel 3.
-  Verzin geen onbekende bestemming: zet die onzekerheid in tabel 2.
+  Zet een onbekende linkbestemming of editienaam in tabel 2 en vraag om de
+  ontbrekende informatie.
 - Behoud ook een tabel zonder bevindingen: gebruik één rij met “—” bij locatie
   en regel en “Geen bevindingen”, “Geen aanvullende verificatie nodig” of
   “Geen UTM-aanpassingen nodig” in de inhoudskolom. Een lege tabel betekent
@@ -90,9 +91,9 @@ of mij opdracht geven ze door te voeren:
 
 [TOELICHTING OP VOORGESTELDE UTM-LINKS]
 
-| Locatie      | Voorgestelde URL                                                                                               |
-| ------------ | -------------------------------------------------------------------------------------------------------------- |
-| [Locatie(s)] | [Volledige voorgestelde URL](https://example.org/?utm_source=newsletter&utm_medium=loops&utm_campaign=mail-id) |
+| Locatie      | Voorgestelde URL                                                                                                                                                 |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Locatie(s)] | [Volledige voorgestelde URL](https://onderwijsloket.com/?utm_source=newsletter-tio&utm_medium=loops&utm_campaign=netwerk-nieuwsbrief-13&utm_content=introductie) |
 
 **Aanvullend advies:**
 

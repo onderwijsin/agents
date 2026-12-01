@@ -50,10 +50,14 @@ of gewijzigd; een afzonderlijke draft kan wel worden beoordeeld.
 De teamgidsen bevatten de opgegeven team-ID's en verplichte theme-ID's:
 [Onderwijs in](skills/nieuwsbrief-style-review/reference/onderwijs-in.md) en
 [Trainees in onderwijs](skills/nieuwsbrief-style-review/reference/trainees-in-onderwijs.md).
-De [gedeelde linkregels](skills/nieuwsbrief-style-review/reference/linkregels.md) verplichten `utm_source=newsletter`,
-`utm_medium=loops` en een mailingidentificerende `utm_campaign` op links naar
-traineesinonderwijs.nl, onderwijsin.nl en onderwijsloket.com, inclusief subdomeinen.
-`utm_content` is optioneel en identificeert een blok of tekst. De [algemene Onderwijs in-gids](skills/nieuwsbrief-style-review/reference/onderwijs-in.md) geldt voor alle
+De [gedeelde linkregels](skills/nieuwsbrief-style-review/reference/linkregels.md) vereisen vier UTM-parameters
+op elke link naar traineesinonderwijs.nl, onderwijsin.nl en onderwijsloket.com,
+inclusief subdomeinen. De bron volgt het mailteam (`newsletter-oi` of
+`newsletter-tio`), het medium is `loops`, de campagne verwijst naar de editie en
+de contentwaarde naar het blok. Spaties in deze waarden worden koppeltekens.
+Bestaande UTM-links naar externe domeinen volgen dezelfde parameterregels.
+
+De [algemene Onderwijs in-gids](skills/nieuwsbrief-style-review/reference/onderwijs-in.md) geldt voor alle
 mailtypen: secties, theme-tokens, typografie, radiusregels en patronen.
 Buttons hebben radius 4; secties en gewone afgeronde beelden/vlakken 8.
 De [deep dive-gids](skills/nieuwsbrief-style-review/reference/onderwijs-in-deep-dive-template.md) voegt alleen voor
@@ -176,8 +180,11 @@ Aanvullende runtimechecks voor versie 0.2.0 staan eveneens open:
 | Transactionele mail met en zonder afzonderlijke draft      | Alleen bestaande draft selecteren; gepubliceerde versie weigeren.                                              |
 | Status wordt niet-toegestaan of check faalt tijdens review | Stop bij volgende statuscheck; geen mutatie of preview.                                                        |
 | Verplicht theme ontbreekt of wijkt af                      | Concrete bevinding; geen gedeelde thememutatie of verzonnen API-veld.                                          |
-| Apex, subdomein en misleidende domeinnaam                  | Alleen exacte hostnamen en echte subdomeinen vallen onder UTM-regel.                                           |
+| Intern domein, subdomein en misleidende externe hostname   | UTM vereist op exacte interne hostnamen en echte subdomeinen. Externe links zonder UTM's krijgen er geen.      |
+| Externe link heeft al UTM-parameters                       | Dezelfde vier parameters en waarden als bij interne UTM-links.                                                 |
 | UTM ontbreekt, is dubbel of onjuist                        | Concrete URL-correctie met behoud van andere queryparameters en fragment.                                      |
+| Mail van elk team met links naar meerdere interne domeinen | Vier UTM-parameters per link. De bron volgt het mailteam en de campagnewaarde sluit aan bij de editie.         |
+| Blok met meerdere links en UTM-waarden met spaties         | Herkenbare waarde per blok. Links in hetzelfde blok mogen die delen. Spaties worden koppeltekens.              |
 | Dynamische link of componentlink                           | Verifiëren indien mogelijk; anders expliciet onopgelost, geen gedeelde mutatie.                                |
 
 ## Onderwijs in — broncontrole en referenties
