@@ -77,8 +77,9 @@ De specifieke interviewspacer staat in de patroongids.
 TIO-HEADER-01: iedere mail begint na de Style-metadata met component
 `cmvamz7dm09iz0jypt5ztegl7` (`Header`). Het beeld is
 [Header.png](../assets/traineesinonderwijs/Header.png) uit dit pakket.
-De websitebestemming is `https://traineesinonderwijs.nl`, aangevuld met
-mailinggebonden UTM's; `utm_content=header` mag blijven staan.
+De websitebestemming is `https://traineesinonderwijs.nl`, aangevuld met de
+verplichte parameters uit de [gedeelde linkregels](linkregels.md).
+Een herkenbare `utm_content` voor dit blok is bijvoorbeeld `header`.
 
 De componentwrapper heeft `paddingTop=12` en `paddingBottom=20`.
 De uitgeklapte Image heeft eveneens `paddingTop=12`, `paddingBottom=20`,

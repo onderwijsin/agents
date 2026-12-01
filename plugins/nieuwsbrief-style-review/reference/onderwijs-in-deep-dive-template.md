@@ -153,10 +153,9 @@ STIJL-06 — Agenda:
 
 Bewaar de formulering “om samen te verwerken”; herschrijf de statische
 tekst niet op eigen initiatief. Vergelijk semantisch: XML-inspringing en
-attribuutvolgorde veranderen de inhoud niet. De button erft radius 4 uit het theme; UTM's worden per mailing
-volgens de [gedeelde regels](linkregels.md) ingevuld. Vervang
-`mailing-identificatie` door de identificatie van de huidige mailing. Gedeelde componenten
-blijven ongewijzigd.
+attribuutvolgorde veranderen de inhoud niet. De button erft radius 4 uit het theme.
+Pas de UTM-waarden toe volgens de [gedeelde regels](linkregels.md) en vervang
+`deep-dive-2` door de huidige editie. Gedeelde componenten blijven ongewijzigd.
 
 ```xml
 <Section blockColor="#ffffff" blockBorderRadius="8" paddingTop="32" paddingRight="24" paddingBottom="32" paddingLeft="24">
@@ -164,6 +163,6 @@ blijven ongewijzigd.
   <Paragraph></Paragraph>
   <Paragraph>Wil jij samen met ons werk maken van méér goede mensen in het onderwijs? Plan een meeting met één van onze collega's om samen te verwerken hoe we het onderwijs kunnen versterken.</Paragraph>
   <Paragraph></Paragraph>
-  <Button href="https://meetings.onderwijsin.nl/?utm_source=newsletter&amp;utm_medium=loops&amp;utm_campaign=mailing-identificatie">Plan je meeting</Button>
+  <Button href="https://meetings.onderwijsin.nl/?utm_source=newsletter-oi&amp;utm_medium=loops&amp;utm_campaign=deep-dive-2&amp;utm_content=plan-een-afspraak">Plan je meeting</Button>
 </Section>
 ```
