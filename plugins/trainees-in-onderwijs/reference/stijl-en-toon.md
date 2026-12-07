@@ -31,10 +31,11 @@ Noem de school of lerarenopleiding expliciet wanneer die aan zet is. Spreek een
 schoolteam of opleiding aan met ‘jullie’ als de tekst zich tot de groep richt.
 Houd het perspectief binnen een passage consequent.
 
-Schrijf team- en traineeprofielen vanuit de derde persoon. Gebruik ‘ik’ in
-een toegeschreven verhaal, citaat of persoonlijke mail wanneer die stem en
-ervaring door de spreker of auteur zijn aangeleverd. Geef een ervaring zo weer
-dat de lezer weet wiens ervaring het is.
+Schrijf redactionele introducties bij profielen vanuit de derde persoon.
+Behoud de ik-vorm in een aangeleverd trainee- of trainersprofiel, een
+persoonlijk projectverslag of een eigen verhaal. Gebruik ‘ik’ alleen voor
+een stem die de auteur of spreker heeft aangeleverd. Wanneer een schoolprofiel
+vanuit ‘wij’ spreekt, maak dan duidelijk dat de school aan het woord is.
 
 ## Toon per situatie
 

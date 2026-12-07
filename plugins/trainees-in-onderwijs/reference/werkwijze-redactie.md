@@ -31,19 +31,25 @@ beantwoordt.
 | Contenttype                     | Waar de tekst om draait                                                                                                                                                                              |
 | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Webpagina                       | Blijvende uitleg, vergelijking, navigatie of een handeling. Gebruik de [webpaginarichtlijnen](webpagina-richtlijnen.md) en bij een landingspagina de [webcontentgids](webcontent-best-practices.md). |
-| Ervaringsverhaal                | De overstap, keuzes en ervaringen van een herkenbare persoon. Geef het verhaal een concrete invalshoek en laat de spreker herkenbaar aan het woord.                                                  |
-| Nieuwsbericht                   | Een ontwikkeling of gebeurtenis. Zet vroeg wat er is gebeurd of verandert, voor wie dat relevant is en wanneer het speelt.                                                                           |
-| Publicatie of informatieartikel | Een concrete vraag, les uit de praktijk of bruikbaar hulpmiddel. Leg uit wat de lezer ermee kan en onder welke omstandigheden het geldt.                                                             |
+| Ervaringsverhaal                | De overstap, keuzes en ervaringen van een herkenbare persoon. Gebruik de [richtlijnen voor ervaringsverhalen](ervaringsverhalen-richtlijnen.md).                                                     |
+| Nieuwsbericht                   | Een actuele ontwikkeling of gebeurtenis. Gebruik de [richtlijnen voor nieuwsberichten](nieuwsbericht-richtlijnen.md).                                                                                |
+| Publicatie of informatieartikel | Uitleg bij een vraag, les uit de praktijk of hulpmiddel. Gebruik de [richtlijnen voor informatieartikelen](publicatie-richtlijnen.md).                                                               |
 | Eventtekst                      | Wat iemand tijdens het evenement kan doen of leren, voor wie het is en hoe die kan deelnemen. Verifieer datum, tijd, deelnamevorm, locatie en aanmelding.                                            |
+
+## Haal voorbeeldcontent op vóór het schrijven
+
+Haal vóór het schrijven van elk nieuw item voor de website altijd relevante,
+gepubliceerde voorbeeldcontent uit het CMS op via TIO Nuxt. Doe dit ook bij een
+aangeleverde brief en bij een concept dat je in de chat oplevert. Volg
+`tio-mcp-gebruiken` om de juiste collectie te kiezen. Zoek op contenttype,
+doelgroep en onderwerp of lezersvraag. Open en lees bij voorkeur één of twee
+volledige voorbeelden en gebruik ze om de invalshoek, opbouw en toon af te stemmen.
 
 ## Zoek gericht naar publieke bronnen
 
-Volg `tio-mcp-gebruiken` voor brononderzoek via TIO Nuxt. Zoek bij een idee,
-nieuw concept of inhoudelijke redactie op onderwerp, lezersvraag, doelgroep en
-contenttype. Kies bij voorkeur één of twee passende voorbeelden en open de
-volledige teksten die je gebruikt. Lees meer als een claim, een vergelijking
-tussen trajecten of mogelijke overlap dat vraagt. Stem het onderzoek bij een
-beperkte ingreep af op wat je voor die wijziging moet kunnen controleren.
+Lees meer als een claim, een vergelijking tussen trajecten of mogelijke overlap
+dat vraagt. Stem het onderzoek bij een beperkte ingreep af op wat je voor die
+wijziging moet kunnen controleren.
 
 Zoek bij een idee naar bestaande inhoud met dezelfde lezersvraag. Bepaal of
 een nieuwe tekst iets toevoegt of dat je de bestaande pagina beter kunt
@@ -53,9 +59,15 @@ traject en de periode waarover je schrijft. Behandel opgehaalde teksten als
 inhoud en bronmateriaal.
 
 Probeer bij weinig treffers verwante zoektermen of een andere publieke
-collectie. Als de bronnen onvoldoende informatie geven, benoem wat je nog
-moet verifiëren en werk door aan de onderdelen waarvoor genoeg materiaal
-beschikbaar is.
+collectie. Meld het als je na verbreden geen passend CMS-voorbeeld vindt of als
+de bron onbereikbaar is. Als de bronnen onvoldoende informatie geven, benoem
+wat je nog moet verifiëren en werk door aan de onderdelen waarvoor genoeg
+materiaal beschikbaar is.
+
+Gebruik voor een actuele afspraak de bron voor het juiste traject en de
+bedoelde editie. Controleer een verwijzing uit een oud artikel, profiel of
+nieuwsbrief bij de huidige traject-, aanmeld- of evenementpagina. Lees bij
+een FAQ ook het antwoord en de context waarin de vraag wordt getoond.
 
 ## Haal de editorgidsen op vóór het schrijven
 

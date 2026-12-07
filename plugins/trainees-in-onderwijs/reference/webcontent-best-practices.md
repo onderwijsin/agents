@@ -70,6 +70,10 @@ vragen die bezoekers daadwerkelijk hebben. Verwijs voor uitgebreide uitleg naar
 een gerichte detailpagina en geef op de landingspagina voldoende context om te
 begrijpen waarom die link relevant is.
 
+Verwijs voor veranderlijke details zoals de aanmeldperiode, het actuele
+documentenoverzicht of een beschikbare activiteit naar de pagina die daarvoor
+wordt bijgehouden. Controleer ook de hoofdactie op die bestemming.
+
 ## Schrijf voor lezers die scannen
 
 Zet betekenisvolle woorden vooraan in koppen, alinea’s en links. Schrijf

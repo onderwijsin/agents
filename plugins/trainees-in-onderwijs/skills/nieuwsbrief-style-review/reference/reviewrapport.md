@@ -25,8 +25,8 @@ verzoek om visuele verificatie.
 - Open met “Ik heb **[naam van de e-mail]** gecontroleerd.” Benoem daarna kort
   algemene bevindingen, het team, mailtype en de scope of beperkingen van de controle.
 - Tabel 1 bevat vastgestelde afwijkingen met concrete verbeteracties. Vermeld
-  de waargenomen én gewenste waarde; geef bij tekstlengtes de telling, grens en
-  waar passend een voorstel binnen de toegestane redactionele scope.
+  de waargenomen én gewenste waarde. Zet advies over een lange onderwerpregel
+  of previewtekst met de gemeten en aanbevolen lengte bij **Aanvullend advies**.
 - Tabel 2 bevat onzekerheden en punten die de gebruiker zelf moet verifiëren.
   Benoem wat onbekend is, waarom MCP dit niet kan vaststellen en welke concrete
   controle of input nodig is. Maak een vermoeden niet tot vastgestelde fout.

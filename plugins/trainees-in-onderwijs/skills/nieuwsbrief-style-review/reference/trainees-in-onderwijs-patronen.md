@@ -25,7 +25,8 @@ verplichte rubriek in elke mail. Een inleidende alinea is optioneel.
 
 TIO-AGENDA-02: de hele eventtitel linkt naar de bijbehorende event- of aanmeldpagina,
 met verplichte UTM's voor eigen domeinen. Dagnummer, ondertitel en bestemming
-moeten hetzelfde evenement beschrijven. Maak geen datum op uit een oud template.
+beschrijven dezelfde editie. Gebruik de actuele datum, deelnamevorm en
+bestemming uit de evenementinformatie.
 Geen lege paragrafen tussen titel en ondertitel of tussen opeenvolgende items;
 de itempadding verzorgt de afstand.
 
@@ -93,8 +94,9 @@ geldt. De groet mag formeler of informeler bij de doelgroep passen.
 TIO-TEAM-02: de componentwrapper heeft `paddingTop=4`, `paddingBottom=4`.
 De afbeelding is 232 px breed, met alt “Het team van Trainees in onderwijs”,
 ongerond (radius 0 of niet ingesteld) volgens TIO-RADIUS-01 en bestemming `https://traineesinonderwijs.nl/over-ons/ons-team`
-met UTM's. Behoud componentidentiteit, personen en metadata. Pas de namen alleen
-aan bij bevestigde teaminformatie; raad geen actuele bezetting. Dit kleine
+met UTM's. Behoud componentidentiteit, personen en metadata. De namen uit
+het teampatroon hierboven horen bij het voorbeeld. Pas namen alleen aan bij
+bevestigde teaminformatie voor het gebruikte teambeeld. Dit kleine
 teambeeld hoeft niet naar volle sectiebreedte te worden vergroot.
 
 Het teambeeld wordt binnen een lichtblauwe sectie getoond. De groet is

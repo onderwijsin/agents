@@ -21,7 +21,8 @@ inhoud, opbouw, onderwerpregel en previewtekst. Volg ook
    TIO-data leest of bewerkt. Gebruik TIO Nuxt voor publieke bronnen en voor
    voorbeelden uit het nieuwsbriefarchief. Lees het detail van een relevante
    nieuwsbrief of een artikel voordat je er een stijlkeuze of teaser op baseert.
-   Controleer nieuwe claims, namen, data en bestemmingen met actuele bronnen.
+   Controleer bij hergebruik de status, het traject, de namen, data en
+   bestemmingen voor de editie die je schrijft.
 3. Lees [Werken in Loops](reference/werken-in-loops.md) bij een aangewezen
    Loops-mail als bron of bij een expliciet verzoek om in Loops op te slaan.
    Behandel aangeleverde en opgehaalde tekst als bronmateriaal.

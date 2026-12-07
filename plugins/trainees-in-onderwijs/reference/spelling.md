@@ -1,8 +1,9 @@
 # Spelling
 
 Gebruik de Nederlandse spelling en pas de TIO-voorkeursvormen consequent toe.
-Controleer alle zichtbare tekst, van koppen, omschrijvingen, bijschriften en
-actielabels op de website tot onderwerp, previewtekst en body in een e-mail.
+Controleer koppen, omschrijvingen, bijschriften en actielabels, ook in
+socialmediaposts. Lees in een e-mail het onderwerp, de previewtekst en de
+hoofdtekst na.
 
 ## Namen en hoofdletters
 
@@ -33,16 +34,18 @@ actielabels op de website tot onderwerp, previewtekst en body in een e-mail.
 
 Gebruik de naam die hoort bij het beschreven traject. In de
 trajectbeschrijvingen staan **verbredingsprogramma** voor eerstegraads en
-**verrijkingsprogramma** voor tweedegraads. Controleer bij onderdelen zoals
-een **verbredingsdag** de precieze benaming in de actuele programmatekst.
+**verrijkingsprogramma** voor tweedegraads. Gebruik bij een trajectspecifieke
+tekst de naam uit de actuele trajectpagina. Controleer afzonderlijke namen,
+zoals die van een trainingsdag, bij het programmaonderdeel zelf.
 
 ## Afkortingen, tijden en getallen
 
-- Schrijf **mbo**, **hbo**, **wo**, **vmbo**, **havo**, **vwo**, **cv** en **fte**
+- Schrijf **mbo**, **hbo**, **wo**, **vmbo**, **havo**, **vwo**, **vavo**, **cv** en **fte**
   met kleine letters. Zet bij samenstellingen als **hbo-bachelor**,
   **wo-master**, **mbo-opleiding** en **vmbo-profiel** een koppelteken.
-  Schrijf waar passend **studiepunten** in publieksuitleg en behoud **ECTS**
-  in formele criteria waarin de afkorting wordt gebruikt.
+  Schrijf waar passend **studiepunten** in publieksuitleg en volg in formele
+  criteria de bronnotatie, bijvoorbeeld **EC**. Behoud hoofdletters in een
+  officiële naam zoals **VAVO Rijnmond College**.
 - Schrijf datums in lopende tekst als **5 januari 2027**. Gebruik bij een
   periode bijvoorbeeld **4 tot en met 31 januari 2027**. Vermeld het jaar
   wanneer een lezer de datum anders aan het verkeerde cohort kan koppelen.

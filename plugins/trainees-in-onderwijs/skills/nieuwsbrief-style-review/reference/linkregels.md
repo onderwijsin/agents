@@ -52,6 +52,10 @@ vul de ontbrekende aan. Behoud het pad, overige queryparameters, fragmenten
 en personalisatie, inclusief hun bestaande URL-encoding. Gebruik `?` of `&`
 volgens de bestaande query. Escape `&` als `&amp;` bij serialisatie naar LMX.
 
+Als een link naar een oude editie leidt, meld de bestemming als afzonderlijk
+redactiepunt. Controleer een eventuele vervangende bestemming bij de actuele
+evenement- of trajectpagina.
+
 Controleer bij dynamische bestemmingen de beschikbare expressie en veilige
 voorbeeldwaarden zonder persoonsgegevens. Kan het domein of de uiteindelijke
 query niet worden vastgesteld, meld de link als niet verifieerbaar en vraag om

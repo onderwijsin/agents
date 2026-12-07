@@ -1,4 +1,4 @@
-# Subject en previewtekst — aanwezigheid en lengte
+# Onderwerp en previewtekst — aanwezigheid en lengte
 
 Deze controles gelden voor campagnes, workflowmails en transactionele drafts
 van Trainees in onderwijs. Controleer in de stijlreview de aanwezigheid en

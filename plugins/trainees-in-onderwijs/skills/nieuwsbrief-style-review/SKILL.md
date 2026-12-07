@@ -98,6 +98,8 @@ statuscheck verder.
 Haal daarna inhoudsrevisie en LMX van de toegestane versie op. Lees gebruikte
 themes en componenten om effectieve opmaak en links te begrijpen. Meld ontbrekende
 toegang of gegevens zonder een controle of succesvolle mutatie te suggereren.
+Baseer de stijlreview op deze versie uit Loops. De openbare archiefpagina kan
+helpen om een editie te herkennen.
 
 ## 2. Beoordeel de actuele inhoud
 

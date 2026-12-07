@@ -30,6 +30,10 @@ past. Gebruik de aanleiding, doelgroep en plek in een reeks om de inhoud te kiez
   de lezer kan bespreken. Controleer data, deelnamevoorwaarden en bestemmingen
   bij de actuele bron.
 
+Gebruik een oudere mail uit het openbare archief als voorbeeld van toon en
+opbouw. Controleer een daarin genoemde activiteit, aanmeldperiode of
+wachtlijststatus voor de nieuwe editie.
+
 ## Stijl
 
 - Open kandidaat- en partnermails met een persoonlijke groet, meestal

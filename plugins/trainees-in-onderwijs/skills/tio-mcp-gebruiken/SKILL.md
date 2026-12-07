@@ -26,18 +26,23 @@ Blader door zolang `has_more` waar is en de opdracht meer resultaten vereist.
 Gebruik `list_collections` of `describe_collection` als de juiste collectie of
 tool onduidelijk is. Volg het actuele toolschema.
 
-| Taak                                       | Tools                                                                                                                                                            |
-| ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Artikelonderzoek of schrijfvoorbeelden     | `list_articles` en `get_article`. Filter `type` op `news`, `information` of `story`.                                                                             |
-| Eventtekst of agenda controleren           | `list_events` en `get_event`. Gebruik `period: upcoming` voor aankomende events. Lees datum, deelnamevorm, locatie en aanmeldinformatie uit het detail.          |
-| Programmaonderdelen en veelgestelde vragen | `list_program_items` en `get_program_item`. Lees gekoppelde antwoorden met `get_faq`, of zoek losse vragen met `list_faqs`.                                      |
-| Webpagina opzoeken                         | `list_app_pages` en `get_app_page` met het exacte `path` voor Nuxt-pagina’s. Voor publieke CMS-pagina’s gebruik je `list_pages` en `get_page` met het record-ID. |
-| Eerdere nieuwsbrief als voorbeeld          | `list_newsletters` en `get_newsletter` voor het publieke archief.                                                                                                |
+| Taak                                       | Tools                                                                                                                                                                         |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Artikelonderzoek of schrijfvoorbeelden     | `list_articles` en `get_article`. Filter `type` op `news`, `information` of `story`.                                                                                          |
+| Eventtekst of agenda controleren           | `list_events` en `get_event`. Gebruik `period: upcoming` voor aankomende events. Lees datum, deelnamevorm, locatie en aanmeldinformatie uit het detail.                       |
+| Programmaonderdelen en veelgestelde vragen | `list_program_items` en `get_program_item`. Lees gekoppelde antwoorden met `get_faq`, of zoek losse vragen met `list_faqs`.                                                   |
+| Trainees, scholen en opleiders             | `list_trainees` en `get_trainee` voor traineeprofielen, `list_schools` en `get_school` voor scholen, `get_organisation` met een bekend resource-ID voor een opleider.         |
+| Traineeproject of ervaringscitaat          | `get_project` met een ID uit een gekoppeld traineeprofiel of een projectresource. Zoek korte ervaringscitaten met `list_testimonials` en lees de tekst met `get_testimonial`. |
+| Webpagina opzoeken                         | `list_app_pages` en `get_app_page` met het exacte `path` voor Nuxt-pagina’s. Voor publieke CMS-pagina’s gebruik je `list_pages` en `get_page` met het record-ID.              |
+| Eerdere nieuwsbrief als voorbeeld          | `list_newsletters` en `get_newsletter` voor het publieke archief.                                                                                                             |
 
-Verwijs naar `source_url` waar die beschikbaar is. Probeer bij nul treffers een
-bredere zoekterm of een andere publieke collectie. Benoem bij ontbrekende
-informatie of toegang wat je niet kunt verifiëren en werk verder met het
-beschikbare bronmateriaal. Gebruik `submit_quick_scan` uitsluitend voor een
+Verwijs naar `source_url` waar die beschikbaar is. Verwijs bij een losse FAQ
+of citaat zonder eigen URL naar de geverifieerde pagina waarop de tekst staat.
+Probeer bij nul treffers een bredere zoekterm of een andere publieke collectie.
+Benoem bij ontbrekende informatie of toegang wat je nog moet verifiëren en
+werk verder met het beschikbare bronmateriaal. Gebruik schoolprofielen als
+bron voor onderwijscontext en controleer beschikbaarheid van een traineeplek
+via de actuele route. Gebruik `submit_quick_scan` uitsluitend voor een
 expliciet gevraagde persoonlijke quickscan. Laad vooraf `quickscan-traineeship`
 met `load_skill`.
 

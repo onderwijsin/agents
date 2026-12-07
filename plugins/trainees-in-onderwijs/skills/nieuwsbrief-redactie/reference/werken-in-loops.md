@@ -15,6 +15,8 @@ versie. Controleer bij meerdere mogelijke versies welke de gebruiker bedoelt.
 Verifieer de toegestane versie volgens de controles hieronder zodra de mail
 ook de opslagbestemming is. Lees onderwerp, previewtekst, de hele inhoud en
 relevante personalisatie. Bij chatredactie dient de Loops-mail als leesbron.
+Gebruik voor bewerkingen de Loops-versie die bij het gekozen object hoort.
+Het openbare Nuxt-archief is bruikbaar voor redactionele voorbeelden.
 
 ## Bereid een gevraagde opslag voor
 
