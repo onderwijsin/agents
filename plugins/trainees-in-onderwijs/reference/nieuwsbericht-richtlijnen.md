@@ -1,0 +1,1 @@
+# Richtlijnen voor nieuwsberichten

@@ -31,6 +31,19 @@
       "description": "Schrijf en redigeer Onderwijs in-websitecontent, nieuwsbrieven en mailings in de chat of als Loops-draft."
     },
     {
+      "name": "trainees-in-onderwijs",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trainees-in-onderwijs"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "description": "Bedenk, schrijf en redigeer content voor Trainees in onderwijs met publieke bronnen en werk op verzoek in het CMS of Loops."
+    },
+    {
       "name": "agent-instructie",
       "source": {
         "source": "local",

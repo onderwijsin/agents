@@ -1,0 +1,16 @@
+{
+  "apps": {
+    "tio-nuxt": {
+      "id": "asdk_app_6b12dd1d36b48191bc3635c972c9794b",
+      "required": true
+    },
+    "tio-directus": {
+      "id": "asdk_app_6b15c264b47c8191b395f90d10dd90d1",
+      "required": false
+    },
+    "loops": {
+      "id": "asdk_app_6a76060a3cbc81919eaaca7e37e830fe",
+      "required": false
+    }
+  }
+}
