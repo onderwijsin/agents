@@ -572,6 +572,33 @@ test("registered app references are package-local and support a Claude MCP adapt
   });
 });
 
+test("registered app mappings reject optional workspace dependencies", async () => {
+  await fixture(async (root) => {
+    const path = await addPlugin(root);
+    const manifestPath = join(path, "plugin.json");
+    const manifest = JSON.parse(await readFile(manifestPath, "utf8")) as Record<string, unknown>;
+    manifest.extensions = {
+      "com.openai": {
+        interface: { displayName: "Draft", shortDescription: "Draft text." },
+        apps: "./.app.json",
+      },
+    };
+    await writeFile(manifestPath, JSON.stringify(manifest));
+
+    const appPath = join(path, ".app.json");
+    for (const [flags, diagnostic] of [
+      [{ required: false }, /apps\.loops\.required/],
+      [{ optional: true }, /apps\.loops.*optional/],
+    ] as const) {
+      await writeFile(
+        appPath,
+        JSON.stringify({ apps: { loops: { id: "asdk_app_example", ...flags } } }),
+      );
+      await assert.rejects(validate(root), diagnostic);
+    }
+  });
+});
+
 test("OpenAI presentation rejects empty required fields", async () => {
   await fixture(async (root) => {
     const path = await addPlugin(root);

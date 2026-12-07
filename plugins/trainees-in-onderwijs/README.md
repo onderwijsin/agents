@@ -55,14 +55,15 @@ De gedeelde redactiedocumenten staan in [`reference/`](reference/).
 
 ## Apps en toegang
 
-| App          | Wanneer nodig                                                                                                                                                                              |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| TIO Nuxt     | Standaardbron voor publieke TIO-informatie en schrijfvoorbeelden.                                                                                                                          |
-| TIO Directus | Optionele koppeling bij installatie. Nodig voor de editorgidsen bij website-Markdown en voor expliciet gevraagde CMS-bewerkingen. De rechten van het verbonden account bepalen de toegang. |
-| Loops        | Optioneel bij installatie. Nodig voor nieuwsbriefstijlreview, het lezen van een aangewezen Loops-mail en het bewerken van een concept op verzoek.                                          |
+| App          | Wanneer nodig                                                                                                                                         |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| TIO Nuxt     | Standaardbron voor publieke TIO-informatie en schrijfvoorbeelden.                                                                                     |
+| TIO Directus | Nodig voor de editorgidsen bij website-Markdown en voor expliciet gevraagde CMS-bewerkingen. De rechten van het verbonden account bepalen de toegang. |
+| Loops        | Nodig voor nieuwsbriefstijlreview, het lezen van een aangewezen Loops-mail en het bewerken van een concept op verzoek.                                |
 
-Het [appmanifest](.app.json) verwijst naar de drie geregistreerde apps. De
-ChatGPT Business-workspace beheert appbeschikbaarheid en toegangsrechten. Volg
+Het [appmanifest](.app.json) declareert de drie geregistreerde apps als
+vereiste afhankelijkheden voor marketplace-import. De ChatGPT Business-workspace
+beheert appbeschikbaarheid en toegangsrechten. Volg
 voor installatie de [marketplacehandleiding](https://github.com/onderwijsin/agents/blob/main/docs/marketplace-distribution.md).
 De appkoppelingen volgen het [OpenAI-pluginformaat](https://developers.openai.com/plugins/build/plugins#plugin-structure).
 Claude Code heeft een catalogusvermelding. Gebruik van de keuzehulp met live tools

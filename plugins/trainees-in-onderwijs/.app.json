@@ -6,11 +6,11 @@
     },
     "tio-directus": {
       "id": "asdk_app_6b15c264b47c8191b395f90d10dd90d1",
-      "required": false
+      "required": true
     },
     "loops": {
       "id": "asdk_app_6a76060a3cbc81919eaaca7e37e830fe",
-      "required": false
+      "required": true
     }
   }
 }

@@ -77,10 +77,11 @@ met technische ID `asdk_app_6acfac4f5ef08191855806720d766a68`. Het rootmanifest
 verwijst naar dit bestand via `extensions.com.openai.apps`. Er zit geen `mcp.json`
 in de ChatGPT-import, zodat de app-verbinding apart door de workspace wordt beheerd.
 Daarnaast koppelt `.app.json` Loops met ID
-`asdk_app_6a76060a3cbc81919eaaca7e37e830fe`. Loops is als appmapping niet verplicht
-voor websiteskills (`required: false`); de nieuwsbriefskill vereist de verbinding
-wel zodra Loops-werk nodig is. De Onderwijs in-app gebruikt `https://onderwijsin.nl/mcp`; de beschikbare tools en leesrechten
-worden bepaald door de bestaande appconfiguratie en workspacebeleid.
+`asdk_app_6a76060a3cbc81919eaaca7e37e830fe`. Beide apps zijn verplichte
+afhankelijkheden bij marketplace-import. De nieuwsbriefskill gebruikt Loops
+voor werk aan een Loops-mail. De Onderwijs in-app gebruikt
+`https://onderwijsin.nl/mcp`. De bestaande appconfiguratie en het workspacebeleid
+bepalen de beschikbare tools en leesrechten.
 
 Een beheerder moet de bestaande app voor de bedoelde rollen beschikbaar maken en
 de plugin-installatie op **Available** of **Installed** zetten. De cataloguspolicy

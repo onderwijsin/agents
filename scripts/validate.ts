@@ -92,7 +92,7 @@ const appMetadata = z.strictObject({
   apps: z
     .record(
       name,
-      z.strictObject({ id: z.string().trim().min(1), required: z.boolean().optional() }),
+      z.strictObject({ id: z.string().trim().min(1), required: z.literal(true).optional() }),
     )
     .refine((apps) => Object.keys(apps).length > 0),
 });
