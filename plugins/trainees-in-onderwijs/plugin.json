@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trainees-in-onderwijs",
+  "version": "0.1.0",
+  "description": "Bedenk, schrijf en redigeer content voor Trainees in onderwijs met publieke bronnen en werk op verzoek in het CMS of Loops.",
+  "author": {
+    "name": "Onderwijs in"
+  },
+  "repository": "https://github.com/onderwijsin/agents",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "displayName": "Trainees in onderwijs",
+        "shortDescription": "Content maken en redigeren",
+        "developerName": "Onderwijs in",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "defaultPrompt": [
+          "Bedenk drie artikelideeën op basis van onze publieke website.",
+          "Schrijf een artikelconcept in de chat en gebruik bestaande artikelen als voorbeeld.",
+          "Controleer de praktische informatie in deze eventtekst."
+        ]
+      }
+    }
+  }
+}

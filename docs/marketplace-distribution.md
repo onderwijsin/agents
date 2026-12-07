@@ -63,9 +63,10 @@ bewijst geen geïnstalleerde resource-toegang.
 
 ## Nieuwsbriefredactie en afhankelijkheden
 
-Onderwijs in Redacteur koppelt de bestaande Onderwijs in-app en de Loops-app.
-De Loops-mapping is optioneel voor websitewerk; voor live nieuwsbriefredactie
-zijn Loops, diens relevante skills en `nieuwsbrief-style-review` afzonderlijk nodig.
+Onderwijs in Redacteur declareert de Onderwijs in-app en Loops beide als
+vereiste appafhankelijkheid voor marketplace-import. De websiteskills gebruiken
+de Onderwijs in-app voor websitewerk. Voor live nieuwsbriefredactie zijn Loops,
+diens relevante skills en `nieuwsbrief-style-review` nodig.
 De host moet de geïnstalleerde externe skill en pakketresources beschikbaar maken.
 Er is geen automatische transitive plugininstallatie gedeclareerd. Controleer dit
 in een verse chat vóór rollout; `.app.json` levert geen externe skills mee.
