@@ -12,8 +12,10 @@
     "com.openai": {
       "apps": "./.app.json",
       "interface": {
+        "logo": "./assets/plugin-icon.png",
+        "composerIcon": "./assets/plugin-icon.png",
         "displayName": "Trainees in onderwijs",
-        "shortDescription": "Content maken en redigeren",
+        "shortDescription": "Bedenk, schrijf en redigeer content",
         "developerName": "Onderwijs in",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
