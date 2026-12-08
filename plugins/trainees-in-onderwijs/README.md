@@ -97,6 +97,12 @@ Laat elke skill die website-Markdown schrijft of redigeert ook
 `werken-met-markdown-content` uitvoeren. De actuele editorregels komen via
 TIO Directus.
 
+## Pluginicoon
+
+[`assets/plugin-icon.png`](assets/plugin-icon.png) is het icoon voor de marketplace
+en de composer. Beide velden staan in `extensions.com.openai.interface` volgens de
+[OpenAI-instructies voor pluginiconen](https://developers.openai.com/plugins/deploy/submission).
+
 ## Verificatie
 
 Een geïsoleerde installatie met Codex 0.144.5 laadde de zeven skills en vond de
