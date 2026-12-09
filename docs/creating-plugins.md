@@ -53,12 +53,13 @@ presentation icons in root `assets/` and document whole-plugin installation.
 
 Registered OpenAI app mappings use `extensions.com.openai.apps` pointing to a package-local
 `.app.json`; each named mapping contains the technical registered app ID. The validator checks
-that the reference resolves inside the plugin and that the mapping is nonempty. Declare each
-app with `required: true`. The workspace marketplace importer rejects optional app
-declarations, including `required: false` and `optional: true`. Skills can use an app only
-when the task calls for it. Workspace app access and authentication are managed separately.
-An app mapping can coexist with a bundled MCP server for hosts that support that
-packaging. See [OpenAI's app mapping guide](https://developers.openai.com/plugins/build/plugins#reference-an-existing-app-with-appjson).
+that the reference resolves inside the plugin and that the mapping is nonempty. Use
+`required: true` to declare a required app explicitly. The workspace marketplace importer
+has rejected `required: false` and `optional: true`. The local validator accepts an omitted
+`required` field. Verify import and installation behavior in the workspace before relying
+on omission to make an app optional. Workspace app access and authentication are managed
+separately. An app mapping can coexist with a bundled MCP server for hosts that support
+that packaging. See [OpenAI's workspace app mapping guide](https://learn.chatgpt.com/docs/enterprise/plugin-management#reference-an-existing-app-with-appjson).
 
 The initial MCP validation subset supports root `mcp.json` with the Agent Plugins 1.0.0
 schema identifier and named `streamable-http` HTTPS connections without headers or credentials.

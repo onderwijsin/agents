@@ -1,6 +1,6 @@
 ---
 name: tio-mcp-gebruiken
-description: Kies de juiste MCP en tools voor Trainees in onderwijs. Gebruik bij publieke TIO-vragen, brononderzoek voor content en het ophalen van website-editorgidsen. Gebruik ook bij een expliciet CMS-verzoek of om een specifieke Loops-mail te lezen of als concept te bewerken.
+description: Kies de juiste MCP en tools voor Trainees in onderwijs bij brononderzoek voor content, het ophalen van website-editorgidsen, expliciete CMS-verzoeken en het lezen of bewerken van een specifieke Loops-mail.
 license: MIT
 compatibility: Vereist toegang tot TIO Nuxt voor publieke bronnen, TIO Directus voor website-editorgidsen en CMS-bewerkingen of Loops voor nieuwsbriefwerk in Loops.
 ---
