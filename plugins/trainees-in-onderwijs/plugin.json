@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "trainees-in-onderwijs",
   "version": "0.1.1",
-  "description": "Bedenk, schrijf en redigeer content voor Trainees in onderwijs met publieke bronnen en werk op verzoek in het CMS of Loops.",
+  "description": "Zoek informatie over Trainees in onderwijs, schrijf en redigeer content en werk op verzoek in het CMS of Loops.",
   "author": {
     "name": "Onderwijs in"
   },
@@ -15,12 +15,12 @@
         "logo": "./assets/plugin-icon.png",
         "composerIcon": "./assets/plugin-icon.png",
         "displayName": "Trainees in onderwijs",
-        "shortDescription": "Bedenk, schrijf en redigeer content",
+        "shortDescription": "Zoek TIO-informatie, schrijf en redigeer",
         "developerName": "Onderwijs in",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
         "defaultPrompt": [
-          "Bedenk drie artikelideeën op basis van onze publieke website.",
+          "Vergelijk het eerstegraads en tweedegraads traject en link naar de bronnen.",
           "Schrijf een artikelconcept in de chat en gebruik bestaande artikelen als voorbeeld.",
           "Controleer de praktische informatie in deze eventtekst."
         ]

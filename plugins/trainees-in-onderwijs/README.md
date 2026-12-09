@@ -1,12 +1,15 @@
 # Trainees in onderwijs
 
-Assistent voor het TIO-team om contentideeën te bedenken, bronnen te raadplegen en
-teksten te schrijven of te redigeren. Vraag bijvoorbeeld om een artikelconcept in
-de chat, een controle van de praktische gegevens in een eventtekst of een gerichte
-wijziging aan een CMS-concept.
+Assistent voor het TIO-team om publieke informatie op te zoeken en content te
+bedenken, schrijven en redigeren. Vraag bijvoorbeeld om een vergelijking van
+trajecten met bronlinks, een artikelconcept in de chat of een gerichte wijziging
+aan een CMS-concept.
 
 ## Skills
 
+- [TIO-informatie opzoeken](skills/tio-informatie-opzoeken/SKILL.md) beantwoordt
+  vragen, leest specifieke webpagina’s en vergelijkt trajecten of
+  programmaonderdelen met publieke bronnen uit TIO Nuxt.
 - [Artikel schrijven en redigeren](skills/artikel-schrijven-en-redigeren/SKILL.md)
   schrijft en redigeert TIO-nieuwsberichten, informatieartikelen en
   ervaringsverhalen met voorbeelden uit het CMS en de actuele editorgidsen.
@@ -69,13 +72,16 @@ De gedeelde redactiedocumenten staan in [`reference/`](reference/).
 | TIO Directus | Nodig voor de editorgidsen bij website-Markdown en voor expliciet gevraagde CMS-bewerkingen. De rechten van het verbonden account bepalen de toegang. |
 | Loops        | Nodig voor nieuwsbriefstijlreview, het lezen van een aangewezen Loops-mail en het bewerken van een concept op verzoek.                                |
 
-Het [appmanifest](.app.json) declareert de drie geregistreerde apps als
-vereiste afhankelijkheden voor marketplace-import. De ChatGPT Business-workspace
-beheert appbeschikbaarheid en toegangsrechten. Volg
+Het [appmanifest](.app.json) koppelt de drie geregistreerde apps en markeert
+TIO Nuxt expliciet met `required: true`. Voor TIO Directus en Loops is het veld
+`required` weggelaten. De betekenis van die weglating bij GitHub-sync en
+installatie in ChatGPT Business moet nog worden geverifieerd. De workspace beheert
+appbeschikbaarheid en toegangsrechten. Volg
 voor installatie de [marketplacehandleiding](https://github.com/onderwijsin/agents/blob/main/docs/marketplace-distribution.md).
-De appkoppelingen volgen het [OpenAI-pluginformaat](https://developers.openai.com/plugins/build/plugins#plugin-structure).
-Claude Code heeft een catalogusvermelding. Gebruik van de keuzehulp met live tools
-vereist een host die toegang tot de gekoppelde apps levert.
+Zie [OpenAI’s workspacehandleiding voor appkoppelingen](https://learn.chatgpt.com/docs/enterprise/plugin-management#reference-an-existing-app-with-appjson).
+Claude Code heeft een catalogusvermelding. De informatieskill vereist toegang
+tot TIO Nuxt. De appkoppeling voor TIO Nuxt is in dit pakket voor OpenAI
+geconfigureerd.
 
 ### Nieuwsbriefwerk in Loops
 
@@ -121,6 +127,12 @@ en redigeren en Socialmediapost schrijven zijn eerder op dezelfde manier
 gecontroleerd. Bij een eerdere installatie gaf `plugin/read` lege waarden voor de
 weergavenaam en startprompts uit het draagbare manifest.
 
+Met TIO-informatie opzoeken vindt een geïsoleerde Codex-installatie negen
+skills en toont `skills/list` de nieuwe skill als ingeschakeld. Live leestools
+van TIO Nuxt leverden de meeloopdagpagina, beide trajectpagina’s en de details
+van een aankomend webevent. Automatische activatie in ChatGPT Business moet
+nog worden getest.
+
 De losse apps zijn gecontroleerd in Codex. Nuxt leverde een publiek artikel en
 evenement via de bijbehorende lijst- en detailtools. Directus leverde het
 artikelschema, de Markdown Editor-startgids en de drie vervolggidsen. Loops
@@ -136,6 +148,9 @@ laden en de volgende opdrachten goed afhandelen.
 
 | Opdracht                                                                             | Verwacht toolgebruik en resultaat                                                                                                                                                                |
 | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Wat staat er op de pagina over een meeloopdag aanvragen?                             | TIO Nuxt levert de gevraagde pagina. Het antwoord vat de stappen samen en verwijst naar de canonieke pagina.                                                                                     |
+| Vergelijk het eerstegraads en tweedegraads traject op opleiding en begeleiding.      | TIO Nuxt levert beide trajectpagina’s. Het antwoord vergelijkt dezelfde criteria en verwijst naar de gelezen bronnen per traject.                                                                |
+| Wanneer is het volgende webevent en waar meld ik me aan?                             | TIO Nuxt levert de aankomende editie en het eventdetail. Het antwoord geeft de datum en de aanmeldlink voor die editie, indien beschikbaar.                                                      |
 | Schrijf een ervaringsverhaal uit deze interviewnotities.                             | De skill kiest `story`, leest passende CMS-voorbeelden via Nuxt en haalt de editorgidsen via Directus op. De volledige tekst komt in de chat.                                                    |
 | Redigeer deze vergelijking van onderwijsroutes.                                      | De skill kiest `information`, gebruikt dezelfde vergelijkingscriteria per route en controleert tijdgebonden voorwaarden.                                                                         |
 | Schrijf een nieuwsbericht over de opening van onze aanmelding.                       | De skill kiest `news`, leest passende CMS-voorbeelden en controleert de status, het cohort, de deadline en de aanmeldlink.                                                                       |
