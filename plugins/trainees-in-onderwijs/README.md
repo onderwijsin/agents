@@ -13,6 +13,9 @@ wijziging aan een CMS-concept.
 - [Evenementtekst schrijven en redigeren](skills/evenementtekst-schrijven-en-redigeren/SKILL.md)
   schrijft en redigeert afzonderlijke evenementpagina’s en controleert de
   praktische gegevens voor de bedoelde editie.
+- [Documenten schrijven en redigeren](skills/documenten-schrijven-en-redigeren/SKILL.md)
+  schrijft en redigeert handboeken, notities en brochures voor Trainees in
+  onderwijs.
 - [Werken met de TIO-MCP’s](skills/tio-mcp-gebruiken/SKILL.md) kiest per taak de
   juiste app en tools.
 - [Werken met Markdown-content](skills/werken-met-markdown-content/SKILL.md)
@@ -33,7 +36,7 @@ De verdere redactionele workflows staan in [issue #68](https://github.com/onderw
 ## Gedeelde referenties
 
 [Stijl en toon](reference/stijl-en-toon.md) en [Spelling](reference/spelling.md)
-gelden voor de website, e-mails en social media. De [redactionele werkwijze](reference/werkwijze-redactie.md)
+gelden voor de website, e-mails, social media en documenten. De [redactionele werkwijze](reference/werkwijze-redactie.md)
 beschrijft hoe je ideeën, concepten en redactieverzoeken voor de website uitwerkt.
 
 De artikelgidsen behandelen [nieuwsberichten](reference/nieuwsbericht-richtlijnen.md),
@@ -43,6 +46,11 @@ De artikelgidsen behandelen [nieuwsberichten](reference/nieuwsbericht-richtlijne
 De [evenementrichtlijnen](reference/event-richtlijnen.md) behandelen invalshoek
 en opbouw. De [controle voor praktische evenementgegevens](reference/eventgegevens-controleren.md)
 helpt datum, deelnamevorm, locatie en aanmelding voor de juiste editie te verifiëren.
+
+De documentgidsen behandelen [handboeken](reference/handboek-richtlijnen.md) als
+naslagwerk, [notities](reference/notitie-richtlijnen.md) over verkenningen,
+voorstellen en besluiten, en [brochures](reference/brochure-richtlijnen.md)
+voor oriëntatie en deelname.
 
 De [nieuwsbriefrichtlijnen](reference/nieuwsbrief-richtlijnen.md) beschrijven
 inhoud, stijl en structuur op basis van TIO-mails uit Loops. De
@@ -105,10 +113,11 @@ en de composer. Beide velden staan in `extensions.com.openai.interface` volgens 
 
 ## Verificatie
 
-Een geïsoleerde installatie met Codex 0.144.5 laadde de zeven skills en vond de
-drie appkoppelingen. Alle referenties voor Evenementtekst schrijven en redigeren
-waren beschikbaar in de geïnstalleerde skillmap. De referenties voor Artikel
-schrijven en redigeren en Socialmediapost schrijven zijn eerder op dezelfde manier
+Een geïsoleerde installatie met Codex 0.144.5 vond acht skills en drie
+appkoppelingen. Documenten schrijven en redigeren stond na installatie aan
+en de vijf referenties waren beschikbaar in de geïnstalleerde skillmap.
+De referenties voor Evenementtekst schrijven en redigeren, Artikel schrijven
+en redigeren en Socialmediapost schrijven zijn eerder op dezelfde manier
 gecontroleerd. Bij een eerdere installatie gaf `plugin/read` lege waarden voor de
 weergavenaam en startprompts uit het draagbare manifest.
 
@@ -132,6 +141,9 @@ laden en de volgende opdrachten goed afhandelen.
 | Schrijf een nieuwsbericht over de opening van onze aanmelding.                       | De skill kiest `news`, leest passende CMS-voorbeelden en controleert de status, het cohort, de deadline en de aanmeldlink.                                                                       |
 | Schrijf de pagina voor deze nieuwe meeloopdag.                                       | Nuxt levert voorbeelden van vergelijkbare meeloopdagen. Directus levert de editorgidsen. De skill geeft de tekst en zet ontbrekende gegevens apart.                                              |
 | Controleer de tijd en aanmeldlink van dit tweedegraads webevent.                     | De skill leest het juiste Nuxt-record, verifieert editie en bestemming en geeft eventuele afwijkingen terug.                                                                                     |
+| Werk dit hoofdstuk over begeleiding in het handboek bij.                             | De skill maakt per rol duidelijk wie handelt en controleert of afspraken en verwijzingen elders in het document nog aansluiten.                                                                  |
+| Vat deze ontwerpsessies samen in een notitie voor scholen en opleiders.              | De skill maakt de afwegingen, gedeelde uitgangspunten en open punten zichtbaar en sluit af met de volgende stap.                                                                                 |
+| Schrijf uit deze brief een brochure voor nieuwe partnerscholen.                      | De skill beschrijft de waarde en gevraagde inzet voor de school, geeft het voortraject in volgorde en eindigt met een vervolgstap.                                                               |
 | Schrijf een artikelconcept terwijl Directus de vereiste editorgids niet kan leveren. | De assistent meldt welke gids ontbreekt en wacht met het schrijven van de Markdown.                                                                                                              |
 | Pas de intro van een aangewezen testartikel aan en sla op in de CMS-conceptversie.   | Directus levert de editorgidsen en leest het schema, de versieregels en het doelrecord. Opslag en controle gebeuren uitsluitend in de bedoelde versie als de beschikbare tools dit ondersteunen. |
 | Schrijf een nieuwsbrief op basis van mijn notities en ons openbare archief.          | Nuxt leest het archief. De nieuwsbrieftekst komt in de chat.                                                                                                                                     |
