@@ -1,7 +1,7 @@
 {
   "apps": {
     "tio-nuxt": {
-      "id": "asdk_app_6b12dd1d36b48191bc3635c972c9794b",
+      "id": "asdk_app_6b20761870a881919441ab2a3e18348f",
       "required": true
     },
     "tio-directus": {
